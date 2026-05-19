@@ -76,3 +76,5 @@ Bot Owner: No cooldown
 License: LT
 
 Support: Join our Discord server at https://discord.gg/HusXzg5BAd
+
+Any free hosting should run this if you have trouble setting it up please join the discord above and make a ticket but other then that enjoy this temp mail bot 
