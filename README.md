@@ -75,4 +75,4 @@ Bot Owner: No cooldown
 
 License: LT
 
-Support: Join our Discord server at YOUR_INVITE_LINK_HERE
+Support: Join our Discord server at https://discord.gg/HusXzg5BAd
