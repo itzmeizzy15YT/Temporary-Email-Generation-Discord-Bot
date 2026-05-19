@@ -1,0 +1,10 @@
+{
+  "name": "luckytools-temp-mail",
+  "version": "1.0.0",
+  "description": "Temporary email generator bot for Discord using temp-mail.io API",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.0"
+  }
+}
